@@ -48,26 +48,52 @@ This system uses 3 specialized AI stages:
 - Fast prototyping using RAD methodology
 - Modular stages - easy to change VLM, LLM or Diffusion model
 
-## 📂 Project StructureRAD-Image-Generation/
+## 📂 Project Structure
+RAD-Image-Generation/
 │
 ├── image_generation.ipynb   # Main code - Task 1 to Task 4
 ├── requirements.txt         # Dependencies
 ├── README.md                # Project documentation
 └── .env.example             # Example env filejavascript
-## 🚀 How To Run
 
-### 1. Clone the repo
-```bash
-git clone https://github.com/Priya2519/RAD-Image-Generation.git2. Install dependenciesbashpip install -r requirements.txt3. Add your NVIDIA API Key
-Create a .env file:javascriptNVIDIA_API_KEY=your_api_key_here4. Run the projectbashjupyter notebook image_generation.ipynbThen run Task 1, 2, 3 and finally Task 4.
-📊 Example Output
+## 2. Install dependencies
+- pip install -r requirements.txt
+
+## 3. Add your NVIDIA API Key
+- NVIDIA_API_KEY=your_api_key_here
+
+## 4. Run the project
+- jupyter notebook image_generation.ipynb
+
+- Then run Task 1, 2, 3 and finally Task 4.
+
+### 📊 Example Output
 Input: 1 Image
+
 Output:
-Image 1: Starry Night SkyImage 2: Abstract Colourful PaintingImage 3: Art Gallery with FramesImage 4: Cyberpunk Neon Hall🎯 What I Learned
-How to build RAD applications using LLMsHow VLM + LLM + Diffusion Model work together in one pipelineHow Prompt Engineering improves image generation qualityHow to use LangGraph for chaining AI modelsHow to integrate NVIDIA NIM LLMs🔮 Future Improvements
-Add Streamlit UI to upload any imageAdd user control for style - cartoon, realistic, paintingAdd image editing - change background, colour, styleAdd parallel generation for faster outputAdd download button for generated images👩‍💻 Author
-Priya Dharshini V G
+Image 1: Starry Night Sky
+Image 2: Abstract Colourful Painting
+Image 3: Art Gallery with Frames
+Image 4: Cyberpunk Neon Hall
+
+### 🎯 What I Learned
+
+- How to build RAD applications using LLMs
+- How VLM + LLM + Diffusion Model work together in one pipeline
+- How Prompt Engineering improves image generation quality
+- How to use LangGraph for chaining AI models
+- How to integrate NVIDIA NIM LLMs
+
+### 🔮 Future Improvements
+- Add Streamlit UI to upload any image
+- Add user control for style - cartoon, realistic, painting
+- Add image editing - change background, colour, style
+- Add parallel generation for faster output
+- Add download button for generated images
+
+### 👩‍💻 Author Priya Dharshini V G
 LinkedIn: https://www.linkedin.com/in/priya-dharshini-v-g/
 GitHub: https://github.com/Priya2519
-📜 Certificate
-This project was built as part of NVIDIA Certified Course: Rapid Application Development using Large Language Models
+
+### 📜 Certificate
+-This project was built as part of NVIDIA Certified Course: Rapid Application Development using Large Language Models
